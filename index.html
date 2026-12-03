@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Prajwal Lonkar — DevOps & Cloud Engineer with AWS, Linux, Docker, CI/CD, automation and database experience."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Prajwal Lonkar | SDE | DevOps & Cloud Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="progress" id="progress"></div>
+    <header class="header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Prajwal Lonkar home"
+          ><span class="brand-mark">PL</span
+          ><span>Prajwal Lonkar<span class="brand-dot">.</span></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#projects">Projects</a><a href="#experience">Experience</a
+          ><a href="#education">Education</a
+          ><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
+        </div>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch color theme"
+          title="Switch color theme"
+        >
+          ☼
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <!-- <div class="eyebrow">
+              <span class="status-dot"></span> DEVOPS · CLOUD · AUTOMATION
+            </div> -->
+            <p class="hero-intro">Hello, I'm</p>
+            <h1>Prajwal <span class="gradient-text">Lonkar.</span></h1>
+            <h2>SDE + DevOps &amp; Cloud Engineer</h2>
+            <p class="hero-description">
+              Software Engineer with 3+ years of experience in the 
+              blockchain fintech sector, specializing in backend engineering, cloud 
+              infrastructure, and DevOps.
+            </p>
+            <div class="hero-tags">
+              <span>AWS</span><span>Docker</span><span>Jenkins</span><span>Linux</span
+              ><span>CI/CD</span><span>Kubernetes</span><span>Terraform</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects"
+                >Explore my work <span>↘</span></a
+              ><a
+                class="btn btn-secondary"
+                href="assets/Prajwal_Lonkar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Download resume <span>↓</span></a
+              >
+            </div>
+            <div class="hero-meta">
+              <span><i class="pin-icon">⌖</i> Pune, India</span>
+              <span><i class="status-dot"></i> Open to learning &amp;
+                opportunities</span>
+            </div>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="photo-frame">
+              <img
+                src="assets/prajwal-lonkar.jpg"
+                alt="Professional portrait of Prajwal Lonkar"
+              />
+            </div>
+            <div class="floating-card card-aws">
+              <span class="mini-icon">☁</span>
+              <div>
+                <strong>AWS &amp; Cloud</strong><small>Infrastructure</small>
+              </div>
+            </div>
+            <div class="floating-card card-automation">
+              <span class="mini-icon">⌘</span>
+              <div>
+                <strong>Automation</strong><small>CI/CD · Scripting</small>
+              </div>
+            </div>
+            <div class="visual-caption">
+              <span class="caption-line"></span
+              ><span>Curious mind. Reliable systems.</span>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"
+          ><span class="scroll-mouse"></span> Scroll to explore</a
+        >
+      </section>
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">01 / ABOUT ME</p>
+            <h2>
+              Building the service<br />and
+              <span class="gradient-text">the pipeline that ships it.</span>
+            </h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p class="lead">
+                I'm a SDE &amp; with 3+ years of experience
+                across backend development and managing 
+                cloud infrastructure on AWS. 
+              </p>
+              <p>
+                My work spans across building backend in NodeJs
+                alongside managing AWS infrastructure fundamentals, Linux
+                administration, deployment support, SQL performance tuning and
+                workflow automation in insurance and financial domains. I enjoy
+                learning by building hands-on projects and making systems more
+                secure, observable and efficient.
+              </p>
+              <p>
+                Given my fintech experience and familiarity with blockchain
+                engineering:I understand the problem, automate repeatable work,
+                monitor outcomes and document what changed.
+              </p>
+              <a    
+                class="text-link"
+                href="https://www.linkedin.com/in/prajwal-lonkar-007j"
+                target="_blank"
+                rel="noopener noreferrer"
+                >More about my journey <span>↗</span></a
+              >
+            </div>
+            <div class="stats-grid reveal">
+              <article class="stat-card">
+                <span class="stat-number">3+</span
+                ><span class="stat-label">Years of experience</span
+                ><small>Software, engineering &amp; cloud work</small>
+              </article>
+              <!-- <article class="stat-card">
+                <span class="stat-number">60%</span
+                ><span class="stat-label">Fewer manual cycles</span
+                ><small>Automation with Python &amp; PL/SQL</small>
+              </article> -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">02 / TECHNICAL TOOLKIT</p>
+            <h2>Tools I work with<span class="gradient-text">.</span></h2>
+            <p class="section-subtitle">
+              A practical toolkit across cloud, automation, operations and data
+              systems. Exposure/working knowledge is labelled in the resume.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">☁</span
+                ><span class="skill-index">01</span>
+              </div>
+              <h3>AWS &amp; Cloud</h3>
+              <p>
+                Cloud infrastructure, networking, access control and high
+                availability.
+              </p>
+              <div class="chip-list">
+                <span>EC2</span><span>S3</span><span>VPC</span><span>IAM</span
+                ><span>RDS</span><span>Lambda</span
+                ><span>ALB / ELB</span><span>Auto Scaling</span
+                ><span>CloudWatch</span><span>Multi-EZ</span
+                ><span>EKS</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">⌘</span
+                ><span class="skill-index">02</span>
+              </div>
+              <h3>DevOps &amp; Delivery</h3>
+              <p>
+                Container workflows, version control and deployment practices.
+              </p>
+              <div class="chip-list">
+                <span>Docker</span><span>Git</span><span>GitHub</span
+                ><span>CI/CD</span><span>Jenkins</span
+                ><span>Terraform</span
+                ><span>Kubernetes</span
+                ><span>EKS</span
+                ><span>ArgoCD</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">⌁</span
+                ><span class="skill-index">03</span>
+              </div>
+              <h3>Linux &amp; Automation</h3>
+              <p>
+                System administration, scripting and repeatable operational
+                tasks.
+              </p>
+              <div class="chip-list">
+                <span>Linux</span><span>Nginx</span><span>Python</span
+                ><span>Shell / Bash</span><span>Configuration management</span
+                ><span>Deployment automation</span><span>Log analysis</span
+                ><span>RCA</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">◉</span
+                ><span class="skill-index">04</span>
+              </div>
+              <h3>Monitoring &amp; Security</h3>
+              <p>
+                Operational visibility, network security and access management.
+              </p>
+              <div class="chip-list">
+                <span>Security Groups</span><span>Least privilege</span
+                ><span>Prometheus</span
+                ><span>Grafana </span
+                ><span>Incident management</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">⌗</span
+                ><span class="skill-index">05</span>
+              </div>
+              <h3>Backend &amp; Engineering</h3>
+              <p>
+                Data processing, query tuning, reconciliation and quality
+                checks.
+              </p>
+              <div class="chip-list">
+                <span>NodeJs</span><span>PostgreSQL</span
+                ><span>MongoDB</span><span>Javascript</span><span>Typescript</span
+                ><span>Blockchain</span><span>Web3</span><span>RCA</span>
+              </div>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-top">
+                <span class="skill-icon">◎</span
+                ><span class="skill-index">06</span>
+              </div>
+              <h3>Ways of working</h3>
+              <p>Collaborative delivery and structured quality practices.</p>
+              <div class="chip-list">
+                <span>JIRA</span><span>Agile / Scrum</span><span>UAT</span
+                ><span>SDLC</span
+                ><span>Technical documentation</span><span>Code reviews</span
+                ><span>BitBucket</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">03 / SELECTED PROJECTS</p>
+            <h2>
+              Turning ideas into
+              <span class="gradient-text">infrastructure.</span>
+            </h2>
+          </div>
+          <div class="projects-grid">
+            <a
+  class="project-card-link"
+  href="https://github.com/prajwal-lonkar/eco-footprintX"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="View Production-Ready 3-Tier Web Application on GitHub"
+>
+  <article class="project-card reveal" data-category="cloud">
+    <div class="project-visual visual-cloud">
+      <!-- <span class="project-number">PROJECT / 01</span> -->
+      <img
+        src="assets/three-tier-project.webp"
+        alt="Production-Ready 3-Tier Web Application preview"
+        class="project-image"
+      />
+      <span class="visual-label">3 TIER APPLICATION</span>
+    </div>
+    <div class="project-body">
+      <div class="project-meta">
+        <span>AWS Architecture</span><span>01</span>
+      </div>
+      <h3>Production-Ready 3-Tier Web Application</h3>
+      <p>
+        A three-tier web app (React/Vite, NestJS, MongoDB & Redis) 
+        deployed on AWS EKS using Kubernetes. Uses persistent volumes 
+        for database storage, Kubernetes Secrets for config, and 
+        automated Jenkins + ArgoCD pipelines for deployments.
+      </p>
+      <div class="project-tags">
+        <span>EC2</span><span>EKS</span><span>Kubernetes</span
+        ><span>Jenkins</span><span>CI/CD</span><span>Grafana</span><span>ArgoCD</span><span>Prometheus</span>
+      </div>
+    </div>
+  </article>
+</a>
+
+          </div>
+        </div>
+      </section>
+      <section class="section experience-section" id="experience">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">04 / CAREER JOURNEY</p>
+            <h2>Experience that <span class="gradient-text">adds up.</span></h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-date">SEPT 2023 — OCT 2026</div>
+              <div class="timeline-content">
+                <div class="timeline-title">
+                  <h3>SDE I</h3>
+                  <span class="company">Tech Alchemy · Pune, India</span>
+                </div>
+                <ul>
+                  <li>
+                     Designed, built and maintained backend services and 
+                     REST APIs in Node.js across the full SDLC in a multi
+                     disciplinary Agile team, cutting bug resolution time by 30%.
+                  </li>
+                  <li>
+                     Built and maintained CI/CD pipelines in GitHub Actions and 
+                     Jenkins covering build, test, staging and release 
+                     executing deployments, monitoring rollouts.
+                  </li>
+                  <li>
+                     Triaged and resolved production incidents across backend 
+                     services troubleshooting application, database and 
+                     infrastructure issues.
+                  </li>
+                  <li>
+                    Managed the AWS infrastructure supporting the applications 
+                    EC2, ECS/Fargate, VPC networking,IAM, S3, Secrets Manager
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-date">JUNE 2023 — AUG 2023</div>
+              <div class="timeline-content">
+                <div class="timeline-title">
+                  <h3>SDE Intern</h3>
+                  <span class="company"
+                    >Tech Alchemy · Pune, India</span
+                  >
+                </div>
+                <ul>
+                  <li>
+                    Built utility applications and Typescript/JavaScript validation
+                    scripts for relational data entry.
+                  </li>
+                  <li>
+                    Built and maintained backend services across the full software
+                    development lifecycle using Agile methodology.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+
+      <section class="section education-section" id="education">
+        <div class="container education-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">05 / EDUCATION</p>
+            <h2>Learning is a <span class="gradient-text">constant.</span></h2>
+            <p class="section-subtitle">
+              Building on a computer science foundation with ongoing cloud and
+              DevOps learning.
+            </p>
+          </div>
+          <div class="education-cards reveal">
+            <article class="education-card">
+              <div class="education-symbol">⌂</div>
+              <div>
+                <span class="card-kicker">EDUCATION · 2022 - 2024</span>
+                <h3>Master's</h3>
+                <p>Computer Science</p>
+                <p class="muted">
+                  Savitribai Phule Pune University
+                </p>
+                <span class="gpa">CGPA 8.13</span>
+              </div>
+            </article>
+            <article class="education-card">
+              <div class="education-symbol">◈</div>
+              <div>
+                <span class="card-kicker">EDUCATION · 2019 - 2022</span>
+                <h3>Bachelor's</h3>
+                <p>Computer Science</p>
+                <p class="muted">
+                  Savitribai Phule Pune University
+                </p>
+                <span class="gpa">CGPA 8.63</span>
+              </div>
+            </article>
+            <article class="education-card">
+              <div class="education-symbol">▦</div>
+              <div>
+                <span class="card-kicker">EDUCATION · 2017 - 2019</span>
+                <h3>Higher Secondary</h3>
+                <p>Major - Science</p>
+                <p class="muted">Maharashtra State Board</p>
+              </div>
+            </article>
+            <article class="education-card credly-card">
+               <div class="education-symbol">▦</div>
+              <div>
+                <span class="card-kicker">EDUCATION · Passout 2017</span>
+                <h3>Secondary Education</h3>
+                <p>SSC</p>
+                <p class="muted">Maharashtra State Board</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-panel reveal">
+            <div class="contact-glow"></div>
+            <div class="contact-copy">
+              <p class="eyebrow">06 / CONTACT</p>
+              <h2>
+                Let's build something<br /><span class="gradient-text"
+                  >reliable together.</span
+                >
+              </h2>
+              <p>
+                Interested in cloud infrastructure, DevOps, automation or data
+                systems? Let's connect.
+              </p>
+              <div class="contact-links">
+                <a href="mailto:prajwallonkar007@gmail.com"
+                  ><span>✉</span> prajwallonkar007@gmail.com <b>↗</b></a
+                ><a
+                  href="https://www.linkedin.com/in/prajwal-lonkar-007j"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><span>in</span> LinkedIn <b>↗</b></a
+                ><a
+                  href="https://github.com/prajwal-lonkar"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><span>⌘</span> GitHub <b>↗</b></a
+                >
+              </div>
+            </div>
+            <div class="contact-side">
+              <div class="contact-orbit">PL<span>✦</span></div>
+              <p>Curiosity → Practice → Progress</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">RN</span
+          ><span>Prajwal Lonkar<span class="brand-dot">.</span></span></a
+        >
+        <p>Designed with purpose. Built with curiosity.</p>
+        <div class="footer-right">
+          <span>© <span id="year"></span> Prajwal Lonkar</span
+          ><a href="#home" aria-label="Back to top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
